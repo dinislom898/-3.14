@@ -1,0 +1,20 @@
+son1=(234)
+son2=(1236)
+print(son1+son2)
+print(son1-son2)
+print(son1//son2)
+son4=(98)
+son3=(999)
+print(son3//son4)
+print(son3*son4)
+ism=('rafael')
+familiya=('varane')
+yosh=(16)
+print('mening ismim',{ism},'familiyam',{familiya},'yoshim',{yosh})
+print(son3%son4)
+print(3.14*2*79)
+print(65**2)
+print(35**3)
+
+
+
